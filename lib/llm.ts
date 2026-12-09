@@ -20,12 +20,16 @@ import type { z } from "zod";
 const CLAUDE_BIN = process.env.CLAUDE_BIN || "claude";
 const CLAUDE_MODEL = process.env.CLAUDE_MODEL || ""; // 비우면 사용자 기본 모델
 const LLM_MODE = process.env.LLM_MODE || "claude"; // "claude" | "mock"
-const LLM_PROVIDER = (process.env.LLM_PROVIDER || "claude").toLowerCase(); // "claude" | "codex" | "gemini" | "groq" | "kimi"
+const LLM_PROVIDER = (process.env.LLM_PROVIDER || "claude").toLowerCase(); // "claude" | "codex" | "gemini" | "groq" | "kimi" | "qwen"
 const GEMINI_TEXT_MODEL = process.env.GEMINI_TEXT_MODEL || "gemini-2.0-flash"; // thinking 없음 → JSON 안정
 const GROQ_MODEL = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
 const KIMI_BASE_URL = process.env.KIMI_BASE_URL || "https://api.moonshot.ai/v1"; // Moonshot(Kimi), OpenAI 호환
 const KIMI_MODEL = process.env.KIMI_MODEL || "kimi-k2.7-code-highspeed"; // 빠름+큰 컨텍스트+JSON 안정(검증된 폴백)
 const CODEX_BIN = process.env.CODEX_BIN || "codex";
+const QWEN_BASE_URL = process.env.QWEN_BASE_URL || "http://127.0.0.1:8089/v1";
+// 로컬 llama-server OpenAI 호환
+const QWEN_TIMEOUT_MS = Number(process.env.QWEN_TIMEOUT_MS || 600_000);
+// qwen은 느릴 수 있어 기본 10분
 const CODEX_MODEL = process.env.CODEX_MODEL || ""; // 비우면 사용자 기본 모델(구독)
 const DEFAULT_TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 240_000);
 const EXTRA_ARGS = (process.env.CLAUDE_EXTRA_ARGS || "")
@@ -267,11 +271,61 @@ async function invokeCodex(prompt: string, opts: LlmOptions = {}): Promise<strin
   });
 }
 
+
+/** 저수준: 로컬 Qwen (llama-server OpenAI 호환). */
+async function invokeQwen(prompt: string, opts: LlmOptions = {}): Promise<string> {
+  const messages: { role: string; content: string }[] = [];
+  messages.push({
+    role: "system",
+    content: (opts.system ? opts.system + "\n\n" : "") +
+      "모든 문장은 한국어(한글)로만 쓴다. 중국어·한자·일본어를 섞지 않는다.",
+  });
+  messages.push({ role: "user", content: prompt });
+
+  const body: Record<string, unknown> = {
+    model: process.env.QWEN_MODEL || "qwen4-35b-a3b-heretic",
+    messages,
+    temperature: Number(process.env.QWEN_TEMPERATURE ?? 0.7),
+    max_tokens: Number(process.env.QWEN_MAX_TOKENS || 16384),
+    stream: false,
+    // 생각 모드 끔: 켜 두면 생각만 1만+ 토큰 쓰다 문맥 한도에 닿아 content가 빈다(2026-12-10 시험)
+    chat_template_kwargs: { enable_thinking: false },
+  };
+  // 지시만으로는 중국어 한자가 계속 섞여(3회 연속, 2026-12-10) 서버 문법으로 한자·가나·키릴·베트남어 생성을 막는다
+  // (qwan no-cjk.gbnf와 같은 규칙). 문법과 response_format은 함께 못 쓰므로 JSON은 extractJson+스키마 검증에 맡긴다.
+  body.grammar = "root ::= [^\u4e00-\u9fff\u3400-\u4dbf\uf900-\ufaff\u3040-\u30ff\u0400-\u04ff\u1e00-\u1eff]*";
+
+  const timeoutMs = opts.timeoutMs ?? QWEN_TIMEOUT_MS;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+
+  try {
+    const res = await fetch(`${QWEN_BASE_URL}/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) {
+      throw new Error(`Qwen ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    }
+    const data = (await res.json()) as {
+      choices?: { message?: { content?: string; reasoning_content?: string } }[];
+    };
+    // 추론 모델: content만 사용, reasoning_content 무시
+    const text = data.choices?.[0]?.message?.content ?? "";
+    if (!text) throw new Error("Qwen 빈 응답");
+    return text;
+  } finally {
+    clearTimeout(timer);
+  }
+}
 function invokeLLM(prompt: string, opts: LlmOptions): Promise<string> {
   if (LLM_PROVIDER === "codex") return invokeCodex(prompt, opts);
   if (LLM_PROVIDER === "gemini") return invokeGemini(prompt, opts);
   if (LLM_PROVIDER === "groq") return invokeGroq(prompt, opts);
   if (LLM_PROVIDER === "kimi") return invokeKimi(prompt, opts);
+  if (LLM_PROVIDER === "qwen") return invokeQwen(prompt, opts);
   return invokeClaude(prompt, opts);
 }
 
@@ -308,6 +362,7 @@ export async function llmJson<T>(
   for (let i = 0; i < attempts; i++) {
     try {
       const raw = await invokeLLM(jsonPrompt, { ...opts, json: true });
+      if (LLM_PROVIDER === "qwen") assertNoStrayHan(raw, jsonPrompt);
       const parsed = extractJson(raw);
       return schema.parse(parsed);
     } catch (e) {
@@ -319,6 +374,14 @@ export async function llmJson<T>(
     }
   }
   throw lastErr;
+}
+
+/** 로컬 Qwen은 한국어 문장에 중국어 한자(在世界·坐标系 등)를 섞는다(2026-12-10 시험).
+ *  입력(기사 제목 등)에 원래 있던 한자(美·中 등)는 허용하고, 출력에 새로 생긴 한자만 오류로 본다 → 재시도. */
+function assertNoStrayHan(raw: string, prompt: string): void {
+  const allowed = new Set(prompt.match(/\p{Script=Han}/gu) ?? []);
+  const stray = [...new Set(raw.match(/\p{Script=Han}/gu) ?? [])].filter((c) => !allowed.has(c));
+  if (stray.length) throw new Error(`출력에 한자 섞임: ${stray.slice(0, 10).join("")}`);
 }
 
 /** LLM 출력 텍스트에서 JSON 부분만 안전하게 추출 */
