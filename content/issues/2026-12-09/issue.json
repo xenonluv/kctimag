@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "slug": "2026-12-09",
+    "title": "세계를 무대로하는 한국 — 이번 주, 기록이 흐름이 되다",
+    "dek": "BTS의 빌보드 제패부터 한지의 유네스코 등재까지, 한국 문화의 글로벌 존재감이 산업 전반에서 가시적 성과로 이어지고 있다",
+    "date": "2026-12-09",
+    "weekRange": {
+      "from": "2026-12-02",
+      "to": "2026-12-09"
+    },
+    "coverImageUrl": "https://images.pexels.com/photos/35120793/pexels-photo-35120793.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=450",
+    "backgroundImageUrl": "https://image.pollinations.ai/prompt/abstract%20postmodern%20background%20pattern%2C%20terrazzo%20scatter%20pattern%20of%20small%20fragments%2C%20deep%20navy%20blue%20and%20indigo%2C%20dark%20moody%20background%2C%20glowing%20cyan%20and%20violet%20accent%20lines%2C%20fine%20grain%20texture%2C%20luminous%20high-contrast%20pattern%20on%20very%20dark%20navy%2C%20no%20text%2C%20no%20faces%2C%20no%20logo?width=1280&height=832&nologo=true&seed=19050&model=flux",
+    "curation": {
+      "scanned": 3735,
+      "selected": 30,
+      "breakdown": [
+        {
+          "label": "전통문화",
+          "count": 463
+        },
+        {
+          "label": "K-테크·로봇",
+          "count": 452
+        },
+        {
+          "label": "K-드라마·영화",
+          "count": 452
+        },
+        {
+          "label": "공연·전시·예술",
+          "count": 420
+        },
+        {
+          "label": "K-pop·음악",
+          "count": 395
+        },
+        {
+          "label": "K-뷰티",
+          "count": 371
+        },
+        {
+          "label": "K-푸드·맛집",
+          "count": 353
+        },
+        {
+          "label": "K-게임·e스포츠",
+          "count": 308
+        },
+        {
+          "label": "라이프·트렌드",
+          "count": 278
+        },
+        {
+          "label": "웹툰·웹소설",
+          "count": 243
+        }
+      ],
+      "rationale": "이번 주는 한국 콘텐츠의 글로벌 파급력이 음악·영화·웹툰·전통문화 등 범문화적으로 동시 터진 주였다. 단순 근황이 아니라 산업 판도를 바꾸는 기록적 성과와 제도적 이정표를 골랐다. 특히 한지의 유네스코 등재는 한국 전통문화의 세계적 위상을 재확인한 사건으로, 이번 주 큐레이션의 핵심 축이다."
+    },
+    "analysis": {
+      "method": "local-heuristic-v1",
+      "note": "외부 검색량/SNS 반응이 아닌 수집 뉴스 기반 우선순위 추정치입니다.",
+      "issueCount": 240
+    }
+  },
+  "editorPick": {
+    "headline": "BTS 연간 투어 매출 세계 1위…누적 1조원 돌파",
+    "link": "https://www.sedaily.com/article/20124571?ref=naver",
+    "outlet": "sedaily.com",
+    "why": "방탄소년단의 빌보드 연간 투어 매출 세계 1위 등극은 이번 주 한국 문화를 관통하는 가장 강력한 신호다. 2019년 3위에서 시작해 누적 1조 원 돌파, 그리고 서양 원로 록 밴드들을 제친 이 성과는 K-팝이 더 이상 '아시아에서 시작해 글로벌로 확산되는' 단방향 흐름이 아니라, 빌보드라는 서구 중심 지표 자체에서 정상을 차지하는 패러다임 전환을 의미한다. 메탈리카, 이글스, 폴 매카트니 등 전설적 아티스트들의 건재를 확인한 차트에서 한국 아티스트가 1위에 오른 것은 세대를 넘어 장르와 국경을 초월한 문화적 해일을 증언한다. 특히 테일러 스위프트의 에라스 투어가 집계 제외된 상황에서도 보고된 전체 콘서트 중 1위를 기록했다는 점은, 이 성과가 데이터 기반의 객관적 우위임을 분명히 한다. 이번 주 전 카테고리에 걸쳐 한국 문화의 글로벌 파급력이 확인된 만큼, 이 뉴스가 가장 큰 이슈의 자리에 놓이는 것이 마땅하다.",
+    "imagePrompt": "A massive stadium concert at night viewed from above, tens of thousands of fans holding purple light sticks creating an ocean of lights, confetti raining down, silhouetted performers on an enormous stage, cinematic aerial photography capturing the scale of global fandom",
+    "imageQuery": "BTS stadium concert purple ocean fans aerial view",
+    "analysis": {
+      "rank": 1,
+      "score": 59,
+      "scores": {
+        "importance": 79,
+        "impact": 62,
+        "interest": 37,
+        "psychological": 20,
+        "realtime": 70
+      },
+      "rationale": "5개 기사 · 5개 매체 · 중요도 79 · 파급력 62 · 관심도 37 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+      "sourceCount": 5,
+      "outletCount": 5
+    },
+    "honorableMentions": [
+      {
+        "headline": "전도연, 韓 배우 최초 골든글로브 여우주연상 후보 올라…‘가능한 사랑...",
+        "link": "https://www.kukinews.com/article/view/kuk202612080002"
+      },
+      {
+        "headline": "신세계百, 본점서 특별전 '한지의 능력' 개최",
+        "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364034"
+      },
+      {
+        "headline": "이경수 코스맥스 회장 금탑산업훈장 수상…화장품 ODM 업계 첫 3억불 수...",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215907"
+      },
+      {
+        "headline": "국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다",
+        "link": "https://www.dt.co.kr/article/12099859?ref=naver"
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/35120793/pexels-photo-35120793.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=450",
+      "source": "사진: Stephen Leonardi / Pexels"
+    }
+  },
+  "editorial": {
+    "title": "기록의 해가 흐름이 되다 — 한국 문화의 구조적 도약",
+    "bodyMarkdown": "이번 주 한국 문화 뉴스 풀을 관통하는 키워드는 단 하나, '기록'이다. 방탄소년단이 빌보드 투어 매출 사상 최초의 한국인 1위에 올랐고, 전도연은 한국 배우 최초로 골든글로브 후보에 이름을 올렸다. 한지는 유네스코 인류무형문화유산에 등재됐으며, 코스맥스는 화장품 ODM 업계 최초 3억 달러 수출의 탑을 달성했다. 이 모든 기록은 개별 사건의 합이 아니라, 한국 문화가 산업 전반에서 구조적 체급 상승에 진입하고 있다는 하나의 서사다.\n\n주목할 것은 이 기록들이 동시에, 그리고 서로 다른 영역에서 발생했다는 점이다. 음악·영화·전통문화·뷰티·테크가 각자의 분야에서 나란히 세계적 이정표를 세운 것은 우연의 중첩이 아니라, K-콘텐츠 생태계가 성숙기에 접어들며 파급력이 분산 확산되는 자연스러운 결과다. 과거에는 특정 히어로 콘텐츠가 해외를 뚫으면 그 여파로 관련 산업이 따라가는 패턴이었다면, 이제는 제조·유통·제도·아카이브가 함께 글로벌 기준에 도달하며 생태계 전반의 위상이 올라가는 국면에 있다.\n\n물론 경고도 놓치지 말아야 한다. 식품업계 4조 클럽의 수익성 둔화, 게임 규제의 업데이트 지연, 웹툰 IP의 오프라인 검증 과제는 화려한 성과 이면에서 풀어야 할 숙제들이다. 기록을 세우는 것만큼 그 기록을 지속가능하게 만드는 것이 다음 단계의 과제다. 이번 주가 한국 문화의 '해'라면, 다음 주는 그 해가 흐름이 되어야 할 때다."
+  },
+  "categories": [
+    {
+      "key": "kpop",
+      "label": "K-pop·음악",
+      "entries": [
+        {
+          "headline": "BTS 연간 투어 매출 세계 1위…누적 1조원 돌파",
+          "link": "https://www.sedaily.com/article/20124571?ref=naver",
+          "outlet": "sedaily.com",
+          "pubDate": "2026-12-09T02:12:00.000Z",
+          "blurb": "방탄소년단이 빌보드 연간 투어 차트에서 전 세계 1위를 기록하며 누적 매출 1조 원을 돌파했다. 2019년 이 차트에서 3위까지 올랐던 것이 약 5년 만에 정상을 넘본 것으로, K-팝 아티스트로서 빌보드 투어 매출 사상 최고 성취다. 테일러 스위프트의 에라스 투어는 자료 미제출로 집계에서 제외됐음에도, 보고된 콘서트 전체 중 1위에 오른 의미는 각별하다.",
+          "imagePrompt": "A massive stadium concert at night, thousands of purple lights from fans, silhouettes of performers on a towering stage, confetti in the air, cinematic wide-angle shot conveying global scale",
+          "imageQuery": "BTS world tour concert stadium crowd",
+          "analysis": {
+            "rank": 1,
+            "score": 59,
+            "scores": {
+              "importance": 79,
+              "impact": 62,
+              "interest": 37,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "5개 기사 · 5개 매체 · 중요도 79 · 파급력 62 · 관심도 37 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 5,
+            "outletCount": 5
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/1916816/pexels-photo-1916816.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Wendy Wei / Pexels"
+          }
+        },
+        {
+          "headline": "방탄소년단, 빌보드 연말 '톱 투어' 정상…해외 연말 결산 휩쓸어",
+          "link": "https://www.newsis.com/view/NISX20261209_0003901477",
+          "outlet": "newsis.com",
+          "pubDate": "2026-12-09T02:39:00.000Z",
+          "blurb": "방탄소년단이 빌보드 연말 정산 차트에서 톱 투어 부문 정상에 오르며 해외 연말 결산 다수 부문에서 성과를 거뒀다. 메탈리카, 건즈 앤 로지스, 이글스 등 전설적 아티스트들을 제친 결과로, 세대와 장르를 넘어 전 세계 공연 시장에서 한국 아티스트의 위상을 입증했다. SJM 콘서트가 5위에 오른 가운데 서양 원로 록 밴드들과의 경쟁에서 당당히 1위를 차지한 점이 특히 눈여겨볼 만하다.",
+          "imagePrompt": "Golden trophy on a velvet pedestal surrounded by silhouettes of legendary rock bands, spotlight beams cutting through darkness, symbolic of legacy artists being surpassed",
+          "imageQuery": "Billboard music chart trophy golden",
+          "analysis": {
+            "rank": 3,
+            "score": 54,
+            "scores": {
+              "importance": 71,
+              "impact": 70,
+              "interest": 16,
+              "psychological": 27,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 1개 매체 · 중요도 71 · 파급력 70 · 관심도 16 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 1
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/7005683/pexels-photo-7005683.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: RDNE Stock project / Pexels"
+          }
+        },
+        {
+          "headline": "RM·닝닝, 뉴욕 피살 中 이민자 추모…“아시안 혐오 멈춰라”",
+          "link": "https://www.joongang.co.kr/article/25486116",
+          "outlet": "joongang.co.kr",
+          "pubDate": "2026-12-09T09:51:00.000Z",
+          "blurb": "뉴욕 지하철에서 중국계 이민자 재키 량이 집단폭행으로 사망한 사건에 대해 방탄소년단 RM과 에스파 ningning 등 K팝 스타들이 추모와 반아시아 혐오 규탄 메시지를 냈다. K팝 아티스트가 사회적 정의 이슈에 직접 목소리를 낸 것으로, 글로벌 팬덤을 매개로 한 문화적 연대의 의미를 갖는다. 혐오 표현을 직접 경험했던 RM의 발언에 더욱 무게가 실린다.",
+          "imagePrompt": "A single candle glowing in a dark subway station platform, scattered flowers at the base, moody atmospheric lighting suggesting mourning and solidarity",
+          "imageQuery": "New York subway station candle memorial flowers",
+          "analysis": {
+            "rank": 26,
+            "score": 45,
+            "scores": {
+              "importance": 47,
+              "impact": 58,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 47 · 파급력 58 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/24460825/pexels-photo-24460825.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Ayman Bardi / Pexels"
+          }
+        }
+      ],
+      "note": "BTS의 빌보드 제패는 단순 차트 소식이 아니라 K-팝이 서양 중심 공연 산업을 뒤흔들었다는 구조적 전환점이다. 여기에 K팝 스타의 사회적 발언까지 겹치며 이번 주 음악 카테고리는 성과와 연대가 공존했다."
+    },
+    {
+      "key": "screen",
+      "label": "K-드라마·영화",
+      "entries": [
+        {
+          "headline": "전도연, 韓 배우 최초 골든글로브 여우주연상 후보 올라…‘가능한 사랑...",
+          "link": "https://www.kukinews.com/article/view/kuk202612080002",
+          "outlet": "kukinews.com",
+          "pubDate": "2026-12-07T21:18:00+00:00",
+          "blurb": "전도연이 영화 '가능한 사랑'으로 골든글로브 여우주연감 후보에 올라 한국 배우 최초로 이 부문 지명을 받았다. 작품상, 각본상, 외국어영화상 등 4개 부문 후보에 오른 것 자체가 한국 영화의 골든글로브 역사상 최다 지명이다. 기생충의 역사적 작품상 수상 이후 한국 영화가 다시금 할리우드의 공식 영역에서 인정받은 사례다.",
+          "imagePrompt": "A lone Korean woman in an elegant dark dress standing before a golden globe award podium, dramatic stage lighting, red carpet stretching into the distance",
+          "imageQuery": "Golden Globe Awards ceremony red carpet",
+          "analysis": {
+            "rank": 28,
+            "score": 45,
+            "scores": {
+              "importance": 55,
+              "impact": 42,
+              "interest": 26,
+              "psychological": 27,
+              "realtime": 75
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 55 · 파급력 42 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/7005622/pexels-photo-7005622.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: RDNE Stock project / Pexels"
+          }
+        },
+        {
+          "headline": "전도연, 19년 만에 다시 여성영화인상 수상…\"더 정진하겠다\" 눈물[종합...",
+          "link": "http://www.celuvmedia.com/article.php?aid=1796828456532351011",
+          "outlet": "celuvmedia.com",
+          "pubDate": "2026-12-09T15:02:00.000Z",
+          "blurb": "전도연이 19년 만에 여성영화인상에서 다시 트로피를 들어올리며 수상 소감에서 눈물을 보였다. 칸 영화에서의 경험과 이창동 감독 작품에 대한 치유적 의미를 언급하며 '아직 정점이 아니다'고 다짐한 것이 인상적이다. 골든글로브 후보 지명과 맞물려 한국 여배우의 글로벌 입지를 재확인한 순간이다.",
+          "imagePrompt": "A woman holding a film award trophy with tears glistening, soft warm stage lighting, blurred audience in background, intimate cinematic portrait style",
+          "imageQuery": "Korean film festival award ceremony woman",
+          "analysis": {
+            "rank": 10,
+            "score": 47,
+            "scores": {
+              "importance": 51,
+              "impact": 48,
+              "interest": 37,
+              "psychological": 27,
+              "realtime": 70
+            },
+            "rationale": "5개 기사 · 5개 매체 · 중요도 51 · 파급력 48 · 관심도 37 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 5,
+            "outletCount": 5
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/13306494/pexels-photo-13306494.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: 준섭 윤 / Pexels"
+          }
+        },
+        {
+          "headline": "'고질라 X 콩: 슈퍼노바', 2027년 3월 개봉 확정…스페이스고질라 등장 ...",
+          "link": "http://www.queen.co.kr/news/articleView.html?idxno=467695",
+          "outlet": "queen.co.kr",
+          "pubDate": "2026-12-09T11:26:00.000Z",
+          "blurb": "'고질라 X 콩: 슈퍼노바'가 2027년 3월 개봉 확정되며 스페이스 고질라 등장을 예고했다. 전작 '뉴 엠파이어'가 개봉 첫 주말에만 글로벌 1억 9400만 달러를 기록한 흥행 파워를 감안하면, 프랜차이즈 확장의 다음 단계가 기대되는 대목이다. 몬스터버스의 Hollywood적 블록버스터 전략이 글로벌 관객을 어떻게 끌어들이는지 주목할 만하다.",
+          "imagePrompt": "A colossal ape-like creature standing on a futuristic city skyline at sunset, massive Godzilla silhouette looming in the ocean behind, epic scale cinematic composition",
+          "imageQuery": "Godzilla Kong movie blockbuster city scene",
+          "analysis": {
+            "rank": 8,
+            "score": 48,
+            "scores": {
+              "importance": 67,
+              "impact": 50,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 67 · 파급력 50 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/11233585/pexels-photo-11233585.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Satoshi Hirayama / Pexels"
+          }
+        }
+      ],
+      "note": "전도연의 골든글로브 최초 지명은 한국 영화의 골든글로브 역사에 새 장을 열었다는 점에서 이번 주 가장 중요한 스크린 뉴스다. 할리우드와의 접점이 확대되는 흐름 속에서 프랜차이즈 영화의 글로벌 확장까지 함께 조망했다."
+    },
+    {
+      "key": "webtoon",
+      "label": "웹툰·웹소설",
+      "entries": [
+        {
+          "headline": "'나혼렙' 글로벌 흥행 성과 인정…진성건 넷마블네오 실장, 콘텐츠대상...",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=231014",
+          "outlet": "youthdaily.co.kr",
+          "pubDate": "2026-12-09T07:52:00.000Z",
+          "blurb": "'나 혼자만 레벨업' IP를 게임으로 개발한 넷마블네오 진성건 실장이 콘텐츠 대상에서 수상을 받았다. 글로벌 누적 조회수 143억 회를 기록한 원작의 파워를 게임·웹툰·애니메이션으로 연결하는 IP 선순환 구조가 본격화되고 있음을 보여주는 사례다. 웹소설·웹툰 원작 IP가 대한민국 대표 글로벌 콘텐츠로 성장한 첫 번째 모범 사례로 평가된다.",
+          "imagePrompt": "A glowing webtoon panel floating and transforming into a 3D game world, digital particles connecting book screen to controller, vibrant neon color scheme",
+          "imageQuery": "Korean webtoon digital art gaming crossover",
+          "analysis": {
+            "rank": 18,
+            "score": 46,
+            "scores": {
+              "importance": 59,
+              "impact": 50,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 59 · 파급력 50 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/7887439/pexels-photo-7887439.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Mikhail Nilov / Pexels"
+          }
+        },
+        {
+          "headline": "게임 만들고 시장성까지 검증…경기콘텐츠진흥원, 18개사 제작 지원",
+          "link": "https://www.mt.co.kr/policy/2026/12/08/2026120817002746468",
+          "outlet": "mt.co.kr",
+          "pubDate": "2026-12-08T08:18:00.000Z",
+          "blurb": "경기콘텐츠진흥원이 네이버웹툰·아이코닉스·CJ ENM과 함께 웹툰과 캐릭터, 방송 IP를 활용한 게임 개발을 18개 기업에 지원했다. NC AI의 생성형 AI 솔루션 '바르코'를 활용한 AI 융합 분야도 포함되며, 콘텐츠 제작의 기술 고도화 흐름이 뚜렷하다. 이용자기 테스트 1135건이라는 구체적인 시장 검증을 거치며 웹툰 IP 게임화의 실용성을 입증하는 단계에 진입했다.",
+          "imagePrompt": "Hands collaborating around a table with digital tablets showing comic panels transforming into game characters, bright modern office setting, teamwork concept",
+          "imageQuery": "Korean game development studio team collaboration",
+          "analysis": {
+            "rank": 12,
+            "score": 47,
+            "scores": {
+              "importance": 55,
+              "impact": 52,
+              "interest": 31,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "4개 기사 · 4개 매체 · 중요도 55 · 파급력 52 · 관심도 31 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 4,
+            "outletCount": 4
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: cottonbro studio / Pexels"
+          }
+        },
+        {
+          "headline": "글로벌 누적 조회수 1억 돌파… 네이버웹툰, 용산에서 '이 작품' 릴레이...",
+          "link": "https://www.wikitree.co.kr/articles/1181647",
+          "outlet": "wikitree.co.kr",
+          "pubDate": "2026-12-09T01:46:00.000Z",
+          "blurb": "네이버웹툰이 글로벌 누적 조회수 1억을 돌파한 인기작 '포그랜드'를 릴레이 팝업스토어의 마지막 주자로 선정하고, 12월 10일부터 용산에서 운영한다. 이전까지 여섯 작품의 팝업에 누적 6만 5000명이 방문하며 웹툰 IP의 오프라인 경험 가능성을 검증했다. 팝업 종료 후에도 IP 상품을 상시 판매하는 매장을 운영하며 오프라인 확장을 지속할 계획이다.",
+          "imagePrompt": "A vibrant pop-up store entrance with webtoon-inspired art installations, visitors browsing merchandise, colorful LED displays, modern retail concept space",
+          "imageQuery": "Korean pop-up store webtoon exhibition visitors",
+          "analysis": {
+            "rank": 16,
+            "score": 46,
+            "scores": {
+              "importance": 55,
+              "impact": 50,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 55 · 파급력 50 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/36088717/pexels-photo-36088717.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Blackcurrant Great / Pexels"
+          }
+        }
+      ],
+      "note": "웹툰 IP가 게임·팝업·애니메이션으로 확장되는 선순환 구조가 이번 주 세 가지 뉴스에 고르게 반영됐다. '나혼렙'의 글로벌 흥행이 그 출발점이라면, 제작 지원과 오프라인 경험은 그 다음 단계의 제도적·상업적 기반을 다지는 흐름이다."
+    },
+    {
+      "key": "heritage",
+      "label": "전통문화",
+      "entries": [
+        {
+          "headline": "신세계百, 본점서 특별전 '한지의 능력' 개최",
+          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364034",
+          "outlet": "biztribune.co.kr",
+          "pubDate": "2026-12-09T06:58:00.000Z",
+          "blurb": "신세계백화점 본점에서 '한지의 능력' 특별전이 열렸다. 지난 12월 2일 한지 제작의 전통 지식·기술 및 문화적 실천이 유네스코 인류무형문화유산에 등재된 것을 기념하는 전시로, 한지의 천년 역사를 현대 예술과 접목한 기획이다. 유네스코 등재라는 제도적 성과와 백화점이라는 대중적 플랫폼이 만나는 점에서 전통문화의 현대적 확장 모델을 보여준다.",
+          "imagePrompt": "Delicate traditional Korean hanji paper textures layered with modern artistic installations, warm natural lighting, close-up of paper fibers catching light beautifully",
+          "imageQuery": "Korean traditional hanji paper exhibition art",
+          "analysis": {
+            "rank": 109,
+            "score": 40,
+            "scores": {
+              "importance": 35,
+              "impact": 46,
+              "interest": 31,
+              "psychological": 20,
+              "realtime": 75
+            },
+            "rationale": "4개 기사 · 4개 매체 · 중요도 35 · 파급력 46 · 관심도 31 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 4,
+            "outletCount": 4
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/36064161/pexels-photo-36064161.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Bingqian Li / Pexels"
+          }
+        },
+        {
+          "headline": "‘유네스코 등재, 원주한지의 헌신’ 청와대 초청으로 빛나",
+          "link": "https://www.sportsseoul.com/news/read/1655573?ref=naver",
+          "outlet": "sportsseoul.com",
+          "pubDate": "2026-12-09T11:34:00.000Z",
+          "blurb": "원주시가 원주한지테마파크를 중심으로 유네스코 등재를 이끈 공로를 조명하며, 한지문화재단과 전통 제작 기술 계승자들의 역할을 재조명했다. 청와대 초청 전시를 통해 한지의 가치가 국가 차원에서 인정받은 과정이 담겨 있다. 지역·재단·장인이 함께 만들어낸 유네스코 등재의 궤적을 통해, 전통문화 보존이 개인의 이야기가 아닌 공동의 성과임을 보여준다.",
+          "imagePrompt": "An elderly Korean artisan carefully crafting traditional mulberry paper in a rustic workshop, natural light streaming through wooden windows, documentary photography style",
+          "imageQuery": "Korean traditional paper making artisan workshop",
+          "analysis": {
+            "rank": 111,
+            "score": 40,
+            "scores": {
+              "importance": 43,
+              "impact": 44,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 43 · 파급력 44 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/32650609/pexels-photo-32650609.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Đan Hà / Pexels"
+          }
+        },
+        {
+          "headline": "국가무형유산 최고령 현역 보유자 전기만 장인, 은관문화훈장 받아",
+          "link": "https://www.hani.co.kr/arti/culture/culture_general/1291248.html",
+          "outlet": "hani.co.kr",
+          "pubDate": "2026-12-09T08:34:00.000Z",
+          "blurb": "국가무형유산 최고령 현역 보유자인 전기만 목조각장 장인이 은관문화훈장을 받았다. 가야금산조 및 병창 보유자 문재숙도 함께 훈장을 수상해, 무형유산 전승자의 공적 기여가 국가 차원에서 공식 인정됐다. 최고령 현역 보유자의 수훈은 전승 단절 위기 속에서 경험과 기술의 가치를 다시 한 번 되새기는 계기가 된다.",
+          "imagePrompt": "Weathered hands of a master craftsman holding a wooden sculpture tool, warm workshop background with traditional Korean wood carvings, respectful portrait lighting",
+          "imageQuery": "Korean intangible cultural heritage craftsman award",
+          "analysis": {
+            "rank": 232,
+            "score": 38,
+            "scores": {
+              "importance": 35,
+              "impact": 44,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 35 · 파급력 44 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/19271538/pexels-photo-19271538.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Huy Phan / Pexels"
+          }
+        }
+      ],
+      "note": "한지의 유네스코 등재가 이번 주 전통문화의 최대 이슈이며, 신세계백화점 전시와 원주 테마파크의 발자취 조명이 제도적 성과가 대중과 만나는 통로가 되고 있다. 무형유산 보유자 훈장은 전승의 근간을 기리는 반성의 자리이기도 했다."
+    },
+    {
+      "key": "beauty",
+      "label": "K-뷰티",
+      "entries": [
+        {
+          "headline": "이경수 코스맥스 회장 금탑산업훈장 수상…화장품 ODM 업계 첫 3억불 수...",
+          "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215907",
+          "outlet": "thefirstmedia.net",
+          "pubDate": "2026-12-08T11:38:00.000Z",
+          "blurb": "이경수 코스맥스 회장이 금탑산업훈장을 수상하며 화장품 ODM 업계 최초로 3억 달러 수출의 탑을 달성했다. 인디브랜드의 해외 진출을 지원하며 K-뷰티 생태계 확장에 기여한 공로를 인정받은 것으로, 코스맥스가 단순 제조사를 넘어 K-뷰티 글로벌화의 인프라 역할을 하고 있음을 보여준다. 건강기능식품 ODM까지 영역을 넓히며 사업 다각화도 진행 중이다.",
+          "imagePrompt": "Modern cosmetics manufacturing facility with sleek production lines, global shipping containers in background, professional industrial photography style",
+          "imageQuery": "Korean cosmetics ODM manufacturing facility Cosmax",
+          "analysis": {
+            "rank": 4,
+            "score": 51,
+            "scores": {
+              "importance": 59,
+              "impact": 66,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 75
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 59 · 파급력 66 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/36823725/pexels-photo-36823725.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Adrien Olichon / Pexels"
+          }
+        },
+        {
+          "headline": "대웅제약 나보타, 요르단·레바논과 유통 계약 체결…MENA 진출 12개국으...",
+          "link": "http://www.srtimes.kr/news/articleView.html?idxno=219850",
+          "outlet": "srtimes.kr",
+          "pubDate": "2026-12-09T01:30:00.000Z",
+          "blurb": "대웅제약의 보툴리눔 톡신 '나보타'가 요르단과 레바논에 독점 유통 계약을 체결하며 중동 시장 판도를 12개국으로 넓혔다. 이라크·바레인에 이어 쿠웨이트까지 출시를 예정하며 MENA 지역 전체를 커버하는 전략을 가속화 중이다. K-뷰티와 K-메디컬이 중동 시장에서 함께 성장하는 구조적 패턴이 뚜렷해지고 있다.",
+          "imagePrompt": "Modern medical aesthetics clinic interior in a Middle Eastern city, sleek treatment rooms with desert skyline visible through windows, luxury healthcare concept",
+          "imageQuery": "Korean botulinum toxin medical aesthetics Middle East",
+          "analysis": {
+            "rank": 27,
+            "score": 45,
+            "scores": {
+              "importance": 51,
+              "impact": 52,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 75
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 51 · 파급력 52 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/14438362/pexels-photo-14438362.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: ANVA Marketing / Pexels"
+          }
+        },
+        {
+          "headline": "[오늘의 뷰티] LG생활건강·몽클로스·애경산업·에이피알·파켓",
+          "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47005",
+          "outlet": "financialreview.co.kr",
+          "pubDate": "2026-12-09T09:32:00.000Z",
+          "blurb": "LG생활건강의 VDL 글린트 하이라이터가 일본 큐텐 메가 뷰티 어워즈에서 2년 연속 수상하며 일본 시장에서의 K-뷰티 색조 브랜드 저력을 입증했다. 현지 소비자의 메이크업 트렌드를 반영한 제품 개발이 수출 품목 다변화와 시장 안정화에 기여하고 있는 사례다. 일본이라는 성숙 시장에서 연속 수상은 단순 인기를 넘어 브랜드 충성도 확보의 신호로 해석된다.",
+          "imagePrompt": "Elegant cosmetics display shelf with highlighter compacts catching soft light, Japanese beauty store interior, clean minimalist retail photography",
+          "imageQuery": "Korean cosmetics highlighter Japanese beauty store",
+          "analysis": {
+            "rank": 32,
+            "score": 44,
+            "scores": {
+              "importance": 59,
+              "impact": 42,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 59 · 파급력 42 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/31155527/pexels-photo-31155527.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Dang Hong / Pexels"
+          }
+        }
+      ],
+      "note": "코스맥스 3억 달러 달성, 나보타 중동 12개국 확장, LG생활건강의 일본 연속 수상 — K-뷰티가 제조·의료·색조 세 축에서 동시에 글로벌 성과를 내며 산업 저변을 넓히고 있다."
+    },
+    {
+      "key": "game",
+      "label": "K-게임·e스포츠",
+      "entries": [
+        {
+          "headline": "SOOP, 발로란트 글로벌 오프시즌 대회 3종 중계",
+          "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1785182",
+          "outlet": "gamemeca.com",
+          "pubDate": "2026-12-09T08:50:00.000Z",
+          "blurb": "SOOP이 TJ스포츠가 주최하는 발로란트 글로벌 오프시즌 대회 3종을 중계하며, 젠지·T1 등 한국 구단을 포함한 4개 권역 6개 팀의 글로벌 경쟁을 생중계한다. 중국 샤먼, 미국, 한국에서 동시에 열리는 이번 대회는 e스포츠의 아시아·북미 시장 동시 확장을 보여주는 이벤트다. 간판스타 텐즈가 합류한 T1의 출전 여부도 관전 포인트다.",
+          "imagePrompt": "Esports arena with massive screen showing first-person shooter gameplay, packed audience with team banners, dramatic stage lighting in blue and red tones",
+          "imageQuery": "Valorant esports tournament arena crowd",
+          "analysis": {
+            "rank": 2,
+            "score": 55,
+            "scores": {
+              "importance": 47,
+              "impact": 80,
+              "interest": 42,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "6개 기사 · 6개 매체 · 중요도 47 · 파급력 80 · 관심도 42 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 6,
+            "outletCount": 6
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/6125330/pexels-photo-6125330.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Nathan b Caldeira / Pexels"
+          }
+        },
+        {
+          "headline": "포켓몬·유희왕 잇는 LoL 카드 열풍...이베이, T1 트레이딩 카드 인기",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120410063737139aeda69934_30",
+          "outlet": "beyondpost.co.kr",
+          "pubDate": "2026-12-04T01:36:00.000Z",
+          "blurb": "라이엇게임즈의 리그 오브 레전드 트레이딩 카드 게임 '리프트바운드'가 이베이에서 폭발적 인기를 끌며, 페이커 사인 카드는 4만 1684달러에 거래됐다. 3분기 이베이 핫 키워드 리포트에서 리프트바운드는 99위에서 23위로 76계단 상승했다. 포켓몬·유희왕에 이어 LoL 카드가 글로벌 수집 게임 시장 새 판도를 쓰고 있다는 점에서 게임 문화의 확장을 보여준다.",
+          "imagePrompt": "Rare trading cards spread on a collector's table under magnifying glass, holographic card surfaces reflecting light, global marketplace concept with shipping boxes nearby",
+          "imageQuery": "League of Legends trading card collectible rare",
+          "analysis": {
+            "rank": 50,
+            "score": 42,
+            "scores": {
+              "importance": 47,
+              "impact": 60,
+              "interest": 31,
+              "psychological": 27,
+              "realtime": 10
+            },
+            "rationale": "4개 기사 · 4개 매체 · 중요도 47 · 파급력 60 · 관심도 31 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 4,
+            "outletCount": 4
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/16321207/pexels-photo-16321207.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Erik Mclean / Pexels"
+          }
+        },
+        {
+          "headline": "게임은 발전하는데 규제는 제자리? 한국게임산업협회·규제합리화위원...",
+          "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228751",
+          "outlet": "gamechosun.co.kr",
+          "pubDate": "2026-12-08T14:40:00+00:00",
+          "blurb": "한국게임산업협회와 규제합리화위원회가 게임업계 규제 개선을 위한 간담회를 개최했다. 박용진 부위원장이 '게임은 끊임없이 업데이트되는데 규제는 더디다'고 문제의식을 밝힌 가운데, 세계 시장에서 경쟁하는 한국 게임산업의 구조적 규제 병목을 논의한 첫 공식 자리다. 산업계와 정책당의 간극을 좁히려는 시도가 본격화되고 있다.",
+          "imagePrompt": "Government meeting room with game industry representatives around a long table, documents and screens showing game interfaces, policy discussion atmosphere",
+          "imageQuery": "Korean game industry regulation policy meeting",
+          "analysis": {
+            "rank": 46,
+            "score": 43,
+            "scores": {
+              "importance": 51,
+              "impact": 44,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 51 · 파급력 44 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/19813733/pexels-photo-19813733.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Markus Winkler / Pexels"
+          }
+        }
+      ],
+      "note": "e스포츠 글로벌 중계 확대, LoL 카드의 이베이 열풍, 규제 합리화 간담회 — 게임 산업이 스포츠·수집문화·정책 세 방향에서 동시에 확장의 기로를 찾고 있다."
+    },
+    {
+      "key": "food",
+      "label": "K-푸드·맛집",
+      "entries": [
+        {
+          "headline": "농심, UAE서 '신라면 분식' 운영…중동 체험 마케팅 확대",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906155",
+          "outlet": "newsworks.co.kr",
+          "pubDate": "2026-12-09T13:52:00.000Z",
+          "blurb": "농심이 두바이 호텔과 쇼핑몰에서 '신라면 분식' 체험 공간을 운영하며 중동 시장 공략에 본격 나섰다. 한국농수산식품유통공사의 '넥스트 K-푸드 프로젝트' 일환으로, 수출 선도기업 자격에 협력사 코아통상의 누들누들 브랜드도 함께 참여한다. 단순 수출을 넘어 현지 소비자에게 직접 K-푸드를 체험시키는 전략으로, 브랜드 경험 마케팅의 새 모델을 제시하고 있다.",
+          "imagePrompt": "A stylish Korean ramen pop-up counter in a luxury Dubai hotel lobby, steam rising from bowls, modern Middle Eastern architectural elements blending with Korean street food aesthetics",
+          "imageQuery": "Shin Ramyun Korean food Dubai hotel pop-up",
+          "analysis": {
+            "rank": 7,
+            "score": 48,
+            "scores": {
+              "importance": 43,
+              "impact": 58,
+              "interest": 42,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "6개 기사 · 6개 매체 · 중요도 43 · 파급력 58 · 관심도 42 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 6,
+            "outletCount": 6
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/8839451/pexels-photo-8839451.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: makafood / Pexels"
+          }
+        },
+        {
+          "headline": "'4조 클럽' 늘어나는 식품업계…외형 성장에도 곳간은 '경고등'[NW리포트...",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026120915495656971",
+          "outlet": "newsway.co.kr",
+          "pubDate": "2026-12-09T07:34:00.000Z",
+          "blurb": "국내 식품업계에서 연 매출 4조 원을 넘는 '4조 클럽' 기업이 늘고 있으나, 외형 성장에도 수익성 경고등이 켜졌다는 분석이 나왔다. K-푸드 열풍 속에서도 국내 식품시장 성장세가 둔화하고 있어, 수출 다변화와 내수 전략의 재Adjustment가 시급한 상황이다. 단순 규모가 아니라 체질적 건강함을 점검해야 할 시점이라는 점에서 산업 전체를 성찰하게 하는 리포트다.",
+          "imagePrompt": "Korean food packaging lined up on a factory conveyor belt, financial charts floating as holographic overlays, analytical business atmosphere",
+          "imageQuery": "Korean food industry manufacturing export analysis",
+          "analysis": {
+            "rank": 122,
+            "score": 40,
+            "scores": {
+              "importance": 51,
+              "impact": 48,
+              "interest": 5,
+              "psychological": 27,
+              "realtime": 70
+            },
+            "rationale": "1개 기사 · 1개 매체 · 중요도 51 · 파급력 48 · 관심도 5 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 1,
+            "outletCount": 1
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/31642540/pexels-photo-31642540.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: jason hu / Pexels"
+          }
+        },
+        {
+          "headline": "한식 연구성과로 ‘K-푸드’ 세계화 뒷받침…농진청·한식진흥원 ‘맞손...",
+          "link": "https://www.nongmin.com/article/20261204500556",
+          "outlet": "nongmin.com",
+          "pubDate": "2026-12-04T09:39:00.000Z",
+          "blurb": "농촌진흥청과 한식진흥원이 손잡고 K-푸드 세계화를 위한 학술적 기반을 구축한다. 한식 기록 데이터베이스 구축, 향토음식 발굴, 해외 한식당 및 소비자 조사, 우수 한식당 지정 등 제도적 인프라를 차근차근 쌓아가는 작업이다. 단기 마케팅이 아니라 장기적 한식 글로벌 표준을 만드는 작업으로, K-푸드의 지속가능성을 담보하는 토대가 된다.",
+          "imagePrompt": "Traditional Korean dishes arranged on a wooden table with a researcher taking notes, blend of culinary tradition and academic documentation, warm natural lighting",
+          "imageQuery": "Korean traditional food table spread research documentation",
+          "analysis": {
+            "rank": 142,
+            "score": 39,
+            "scores": {
+              "importance": 51,
+              "impact": 52,
+              "interest": 26,
+              "psychological": 20,
+              "realtime": 10
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 51 · 파급력 52 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/8916173/pexels-photo-8916173.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: makafood / Pexels"
+          }
+        }
+      ],
+      "note": "농심의 중동 체험 마케팅, 4조 클럽의 수익성 경고, 한식 세계화 학술 기반 구축 — K-푸드가 해외 확장·내수 성찰·제도적 토대 세 축에서 동시에 현실적인 과제를 직시하고 있다."
+    },
+    {
+      "key": "tech",
+      "label": "K-테크·로봇",
+      "entries": [
+        {
+          "headline": "국내 첫 자율주행 트레일러, 인천~울산 800㎞ 달린다",
+          "link": "https://www.dt.co.kr/article/12099859?ref=naver",
+          "outlet": "dt.co.kr",
+          "pubDate": "2026-12-09T09:40:00.000Z",
+          "blurb": "스타트업 마스오토와 롯데글로벌로지스가 국내 최초로 자율주행 트레일러를 인천~울산 왕복 800km 화물운송에 투입한다. 한국과 미국에서 동시에 운영하게 되는 이번 시도는 자율주행 상용화의 물류 분야 첫 대규모 실증으로, 기술 완성도와 안전성 데이터를 축적한다는 점에서 산업적 의미가 크다. 스타트업과 대기업의 협력 구조도 주목할 만하다.",
+          "imagePrompt": "Self-driving semi-truck on a Korean highway at dawn, sensor equipment visible on the cab, long straight road stretching to the horizon, futuristic logistics concept",
+          "imageQuery": "Autonomous driving truck highway Korea logistics",
+          "analysis": {
+            "rank": 43,
+            "score": 43,
+            "scores": {
+              "importance": 43,
+              "impact": 52,
+              "interest": 26,
+              "psychological": 27,
+              "realtime": 70
+            },
+            "rationale": "3개 기사 · 3개 매체 · 중요도 43 · 파급력 52 · 관심도 26 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 3,
+            "outletCount": 3
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/36136848/pexels-photo-36136848.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Stephen Cheng / Pexels"
+          }
+        },
+        {
+          "headline": "고흥, '제2우주센터' 확정…재사용 발사체 시대 개막",
+          "link": "https://ysmbc.co.kr/NewsArticle/1549528",
+          "outlet": "ysmbc.co.kr",
+          "pubDate": "2026-12-09T12:20:00.000Z",
+          "blurb": "고흥 제2우주센터가 확정되며 재사용 발사체 시대가 개막됐다. 발사 비용을 크게 줄이는 재사용 기술은 스페이스X를 중심으로 세계 우주산업의 핵심 경쟁력이 된 만큼, 한국의 우주 발사 인프라 확장이 시의적절하다. 제1우주센터의 용량을 넘어서는 독립 발사 체계 구축이라는 점에서 한국 우주 산업의 체급 상승을 기대하게 한다.",
+          "imagePrompt": "Rocket launch pad at coastal space center at sunrise, massive launch tower silhouette against orange sky, ocean horizon in background, aerospace ambition concept",
+          "imageQuery": "Korea space center rocket launch pad Naro",
+          "analysis": {
+            "rank": 47,
+            "score": 43,
+            "scores": {
+              "importance": 51,
+              "impact": 50,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 51 · 파급력 50 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/33673748/pexels-photo-33673748.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Phyllis Lilienthal / Pexels"
+          }
+        },
+        {
+          "headline": "삼성디스플레이, 이주형 부사장 은탑산업훈장 수상…OLED 기술 혁신 공로",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=143470",
+          "outlet": "popcornnews.net",
+          "pubDate": "2026-12-09T08:12:00.000Z",
+          "blurb": "삼성디스플레이 이주형 부사장이 OLED 기술 개발 공로로 은탑산업훈장을 받았다. 30여 년간 디스플레이 업계에 몸담으며 한국을 세계 OLED 패권 국가로 끌어올린 공로를 인정받은 것으로, K-테크 페스티벌 개막식에서의 수상은 산업적 성과가 국가 차원에서 공식 예우받는 자리다. 디스플레이가 한국 기술의 뿌리 산업임을 재확인하는 순간이다.",
+          "imagePrompt": "Glowing OLED display panels in a dark laboratory, vibrant colors emanating from thin flexible screens, engineer's silhouette observing, high-tech research atmosphere",
+          "imageQuery": "Samsung OLED display technology laboratory",
+          "analysis": {
+            "rank": 30,
+            "score": 44,
+            "scores": {
+              "importance": 51,
+              "impact": 40,
+              "interest": 37,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "5개 기사 · 5개 매체 · 중요도 51 · 파급력 40 · 관심도 37 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 5,
+            "outletCount": 5
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/5118460/pexels-photo-5118460.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Российский центр  гибкой электроники / Pexels"
+          }
+        }
+      ],
+      "note": "자율주행 트레일러 상용화, 제2우주센터 확정, OLED 은탑훈장 — 기술 카테고리에서는 미래 인프라 구축과 현재 산업의 권위가 함께 확인됐다."
+    },
+    {
+      "key": "stage",
+      "label": "공연·전시·예술",
+      "entries": [
+        {
+          "headline": "세계로 뻗어가는 K-뮤지컬 …딤프 창작뮤지컬, 글로벌 무대 잇따른 성과",
+          "link": "https://www.imaeil.com/page/view/2026120914305883168",
+          "outlet": "imaeil.com",
+          "pubDate": "2026-12-09T05:37:00.000Z",
+          "blurb": "딤프 창작뮤지컬 수상작 '유앤잇'을 포함한 한국 창작뮤지컬이 해외 공연 무대에서 꾸준한 성과를 거두고 있다. 2019년 딤프 수상 이후 국제 공연 레퍼토리로 성장한 작품들이 글로벌 무대에 잇따라 진출하며, K-뮤지컬의 저변을 넓히고 있다. 단일 히어로 작품이 아니라 복수의 창작 뮤지컬이 동시에 해외에서 인정받는 흐름은 한국 뮤지컬 산업의 체급 상승을 의미한다.",
+          "imagePrompt": "Theater stage with dramatic spotlight on empty seats, curtain about to rise, elegant theater interior with golden accents, anticipation atmosphere",
+          "imageQuery": "Korean musical theater stage performance",
+          "analysis": {
+            "rank": 89,
+            "score": 41,
+            "scores": {
+              "importance": 51,
+              "impact": 56,
+              "interest": 5,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "1개 기사 · 1개 매체 · 중요도 51 · 파급력 56 · 관심도 5 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 1,
+            "outletCount": 1
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/18238104/pexels-photo-18238104.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Hoàng Tiến Việt / Pexels"
+          }
+        },
+        {
+          "headline": "작년 전시산업 매출 18.5조 돌파…개최 건수도 14% 늘어",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01252966645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "outlet": "edaily.co.kr",
+          "pubDate": "2026-12-08T20:03:00+00:00",
+          "blurb": "작년 국내 전시산업 매출이 18.5조 원을 돌파하고 개최 건수도 14% 늘었다. 인증 전시회의 경우 행사당 평균 해외 참가업체 수와 인증 건수가 41% 증가하며 국제화가 가속되고 있다. 전시가 단순 박람회를 넘어 산업별 글로벌 네트워킹 플랫폼으로 진화하고 있음을 보여주는 수치다.",
+          "imagePrompt": "Expanding international trade fair exhibition hall with diverse country pavilions, business professionals networking, aerial view of massive convention center",
+          "imageQuery": "International trade exhibition fair convention hall",
+          "analysis": {
+            "rank": 96,
+            "score": 41,
+            "scores": {
+              "importance": 51,
+              "impact": 56,
+              "interest": 5,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "1개 기사 · 1개 매체 · 중요도 51 · 파급력 56 · 관심도 5 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 1,
+            "outletCount": 1
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/35138560/pexels-photo-35138560.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Tahir Xəlfəquliyev / Pexels"
+          }
+        },
+        {
+          "headline": "크림, 팝업에서 플래그십까지…스미스앤레더로 검증하는 K브랜드 해외 ...",
+          "link": "https://www.venturesquare.net/?p=1135370",
+          "outlet": "venturesquare.net",
+          "pubDate": "2026-12-09T08:32:00.000Z",
+          "blurb": "트렌드 거래 플랫폼 크림이 자사 브랜드 스미스앤레더를 통해 팝업에서 플래그십 매장까지 해외 진출 모델을 검증하고 있다. 현지 총판으로서 매장 운영 전반을 담당하며, MZ세대 중심 고객층에서 글로벌 소비자로 확장을 시도하는 구조다. 플랫폼 기업이 직접 자사 브랜드의 해외 진출을 리드하는 새로운 한국형 글로벌화 경로로 주목된다.",
+          "imagePrompt": "Minimalist fashion brand flagship store interior in a global city, curated leather goods on display, international customers browsing, modern retail concept",
+          "imageQuery": "Korean fashion brand flagship store international",
+          "analysis": {
+            "rank": 177,
+            "score": 39,
+            "scores": {
+              "importance": 43,
+              "impact": 48,
+              "interest": 16,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 1개 매체 · 중요도 43 · 파급력 48 · 관심도 16 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 1
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/33517294/pexels-photo-33517294.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Abhishek  Navlakha / Pexels"
+          }
+        }
+      ],
+      "note": "창작뮤지컬의 글로벌 진출, 전시산업 18조 돌파, 크림의 자체 브랜드 해외화 — 공연·전시·리테일이 경계를 넘나들며 한국 문화 콘텐츠의 무대가 넓어지고 있다."
+    },
+    {
+      "key": "life",
+      "label": "라이프·트렌드",
+      "entries": [
+        {
+          "headline": "포켓몬·유희왕 잇는 LoL 카드 열풍...이베이, T1 트레이딩 카드 인기",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026120410063737139aeda69934_30",
+          "outlet": "beyondpost.co.kr",
+          "pubDate": "2026-12-04T01:36:00.000Z",
+          "blurb": "이베이 3분기 리포트에서 LoL 트레이딩 카드 게임 '리프트바운드'가 76계단 급상승하며 글로벌 수집 문화의 새 아이콘으로 떠올랐다. 페이커 사인 카드는 5만 6000만 원에 거래되며 희소성의 가치를 증명한 가운데, 포켓몬·유희왕에 이은 서구 시장 제3의 카드 열풍 형성이 기대된다.",
+          "imagePrompt": "Holographic trading cards fanned out on a glass table, rare card glowing with special edition markings, collector's magnifying glass nearby, premium collectible atmosphere",
+          "imageQuery": "League of Legends Riftbound trading card collectible",
+          "analysis": {
+            "rank": 50,
+            "score": 42,
+            "scores": {
+              "importance": 47,
+              "impact": 60,
+              "interest": 31,
+              "psychological": 27,
+              "realtime": 10
+            },
+            "rationale": "4개 기사 · 4개 매체 · 중요도 47 · 파급력 60 · 관심도 31 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 4,
+            "outletCount": 4
+          },
+          "image": {
+            "url": "https://image.pollinations.ai/prompt/Holographic%20trading%20cards%20fanned%20out%20on%20a%20glass%20table%2C%20rare%20card%20glowing%20with%20special%20edition%20markings%2C%20collector's%20magnifying%20glass%20nearby%2C%20premium%20collectible%20atmosphere%2C%20editorial%20magazine%20illustration%2C%20minimal%2C%20muted%20earthy%20color%20palette%2C%20subtle%20paper%20grain%20texture%2C%20refined%20fine-art%20style%2C%20soft%20light%2C%20no%20text%2C%20no%20watermark?width=640&height=360&nologo=true&seed=1&model=flux",
+            "source": "AI 생성 이미지"
+          }
+        },
+        {
+          "headline": "스튜디오 니콜슨, 1686 파트너스 투자 유치… 해외 시장 확대 본격화",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593582619707",
+          "outlet": "megaeconomy.co.kr",
+          "pubDate": "2026-12-07T06:18:00.000Z",
+          "blurb": "라이프스타일 브랜드 스튜디오 니콜슨이 1686 파트너스로부터 투자를 유치하며 글로벌 시장 확대에 본격 나선다. 계절과 유행을 초월하는 타임리스 디자인을 추구하는 브랜드로, 영속성을 핵심 가치로 내세우는 투자 유치 자체가 글로벌 라이프스타일 시장의 방향성을 보여준다.",
+          "imagePrompt": "Minimalist lifestyle brand studio interior with carefully curated home objects, natural materials and neutral tones, sustainable design aesthetic",
+          "imageQuery": "Korean lifestyle brand minimalist studio design",
+          "analysis": {
+            "rank": 156,
+            "score": 39,
+            "scores": {
+              "importance": 51,
+              "impact": 58,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 5
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 51 · 파급력 58 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/9594079/pexels-photo-9594079.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Ron Lach / Pexels"
+          }
+        },
+        {
+          "headline": "삼립호빵, 온라인 매출 31% 껑충",
+          "link": "https://www.cnbizm.com/news/articleView.html?idxno=324153",
+          "outlet": "cnbizm.com",
+          "pubDate": "2026-12-08T08:18:00.000Z",
+          "blurb": "삼립호빵이 온라인 매출 31% 성장, 특히 퀵커머스 채널인 비마트에서 133% 성장하며 MZ세대 공략에 성공했다. 전통적인 겨울 간식을 퀵커머스·온라인 쇼핑으로 접목시킨 전략으로, 전통 식품의 채널 다변화가 새로운 소비층을 만들 수 있음을 보여준다.",
+          "imagePrompt": "Korean steamed bread buns in colorful packaging on a convenience store shelf, delivery app interface overlay, young consumer lifestyle concept",
+          "imageQuery": "Samlip hot bread buns Korean snack online shopping",
+          "analysis": {
+            "rank": 155,
+            "score": 39,
+            "scores": {
+              "importance": 43,
+              "impact": 42,
+              "interest": 21,
+              "psychological": 20,
+              "realtime": 70
+            },
+            "rationale": "2개 기사 · 2개 매체 · 중요도 43 · 파급력 42 · 관심도 21 기준으로 산정한 수집 뉴스 기반 우선순위 추정치입니다.",
+            "sourceCount": 2,
+            "outletCount": 2
+          },
+          "image": {
+            "url": "https://images.pexels.com/photos/17345665/pexels-photo-17345665.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=400",
+            "source": "사진: Vladimir Srajber / Pexels"
+          }
+        }
+      ],
+      "note": "LoL 카드 글로벌 열풍, 라이프스타일 브랜드 투자 유치, 삼립호빵의 채널 혁신 — 라이프 카테고리에서는 수집 문화·지속가능 디자인·채널 혁신이 소비 트렌드의 새 축으로 부상하고 있다."
+    }
+  ],
+  "generatedAt": "2026-12-09T16:23:37.085Z"
+}
